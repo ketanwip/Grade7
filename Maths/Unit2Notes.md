@@ -493,6 +493,27 @@ Parentheses matter in the final answer. For example, `(y - b)/m` means the entir
 
 ---
 
+### Topic 11: Two-Step Inequalities
+
+An **inequality** compares quantities using `<`, `>`, `≤`, or `≥`. Its solution is usually a range of values rather than one number.
+
+Solve like an equation by applying the same inverse operations to both sides. **Reverse the inequality sign when multiplying or dividing both sides by a negative number.** Adding or subtracting a number does not reverse it.
+
+**Example:** `2x + 9 > 21` gives `2x > 12`, so `x > 6`. Use an open circle at 6 and shade to the right on a number line.
+
+**Example with a negative:** `11 - 4p < -9` gives `-4p < -20`. Dividing by `-4` reverses the sign: `p > 5`. Check a value such as `p = 6` in the original inequality.
+
+Use an **open circle** for `<` or `>` because the endpoint is excluded; use a **closed circle** for `≤` or `≥` because it is included. Shade in the direction of all solutions.
+
+#### Translate and interpret situations
+
+- “At least” and “a minimum of” mean `≥`; “no more than” and “a maximum of” mean `≤`.
+- “Nine less than nine times a number is at least 36” becomes `9n - 9 ≥ 36`, so `n ≥ 5`.
+- A party budget of at most $300, including $75 for food and $10 per decoration, gives `75 + 10d ≤ 300`, so `d ≤ 22.5`. Because decorations are whole items, the maximum is **22**.
+- Define the variable, write the inequality, solve, and interpret the result in context. Check restrictions such as whole numbers or nonnegative values.
+
+---
+
 ### Unit 2 Strategy Checklist
 
 Before finalizing an answer, ask:
@@ -536,3 +557,8 @@ Before finalizing an answer, ask:
   - `Unit 2 Multi-step Equations worksheet-2.pdf`
   - `Unit 2 Multi-step Equations Variable Both Sides.pdf`
   - `Unit 2 Review.pdf`
+
+- Week of 10/12 to 10/16
+  - `Unit 2 Writing Two-Step Inequalities from a Word Problem.pdf`
+  - `Unit 2 Two-step Inequalties WS.pdf`
+  - `Unit 2 Multi-step Equations w.Variables on both sides..pdf`
