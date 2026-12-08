@@ -795,3 +795,66 @@ Before finalizing an answer, ask:
 - `Unit 1 Approximating Square Roots Worksheet.pdf`
 - `Unit 1 Approximating Square Roots Worksheet Key.pdf`
 - `Unit 1 Approximating Square Roots Practice Key.pdf`
+
+---
+
+## Unit 3: Rates, Proportional Relationships, and Percent
+
+### Rates and Unit Rates
+
+A **rate** compares quantities measured in different units. A **unit rate** gives the amount for one unit. Divide the first quantity by the second and retain the units: 24 miles in 4 hours is 6 miles per hour; $2 for 8 boxes is $0.25 per box. To compare prices, use the same unit and compare the price per item or per ounce. A constant rate lets us scale up or down by the same factor.
+
+### Proportional Relationships
+
+Two quantities are **proportional** when their ratio is constant: `y/x = k` for nonzero `x`, so `y = kx`. The constant `k` is the **constant of proportionality** or unit rate. For example, pizzas at $8 each cost `y = 8x` dollars for `x` pizzas. Their table has a constant cost per pizza and the graph is a straight line through `(0, 0)`. A fixed starting fee gives a nonzero intercept and makes the relationship nonproportional, even if it is linear. Check all corresponding pairs, not merely one ratio.
+
+To solve a proportion, write equivalent ratios in consistent order and units. For `3/4 = x/20`, multiply both sides by 20 to find `x = 15`; cross multiplication gives the same result because `4x = 3(20)`. Check whether the answer makes sense in context.
+
+### Rate of Change, Slope, and Graphs
+
+Rate of change measures change in one quantity per change in another: `Δy/Δx`. For a straight, nonvertical line it is the **slope**, `m = (y₂ − y₁)/(x₂ − x₁)`, also called rise over run. Keep the point order the same in numerator and denominator. For `(2, 3)` and `(6, 11)`, `m = (11 − 3)/(6 − 2) = 2`. Slope may be positive, negative, or zero; a vertical line has undefined slope because its run is zero.
+
+Slope triangles on the same straight line are similar, so their ratios of rise to run are equal. A proportional line has `y = kx` and slope `k`; a nonproportional straight line can have constant slope but does not pass through the origin. On a qualitative graph, interpret each interval in context: an increasing section shows the quantity rising, a flat section shows no change, and a decreasing section shows it falling. Steepness describes rate of change, not the value itself.
+
+### Percent Proportions and Equations
+
+Percent means “per 100.” Relate the **part**, **whole**, and **percent** by `part/whole = percent/100`, or `part = (percent as a decimal) × whole`. For example, 15% of 80 is `0.15 × 80 = 12`; if 12 is 15% of a number, the whole is `12/0.15 = 80`. Identify the whole before setting up the equation, and convert 15% to 0.15 rather than 15.
+
+#### Discounts, Markups, Tax, and Tips
+
+A discount reduces the original price; markup, sales tax, and tip increase the relevant base. Find the change as `base × rate`, then subtract a discount or add an increase. For a $50 item discounted 20%, the discount is $10 and the sale price is $40. Equivalently multiply by `1 − 0.20 = 0.80`. A 7% tax on $40 is $2.80, giving $42.80. Read the problem carefully to identify whether a percentage uses the original price, discounted price, or another base; successive percentages generally do not simply add.
+
+#### Simple Interest
+
+For **simple interest**, `I = Prt`, where `P` is principal, `r` is the annual rate as a decimal, and `t` is time in years. The final balance is `P + I`. For $200 at 5% simple interest for 3 years, `I = 200(0.05)(3) = $30`, so the balance is $230. Convert months to a fraction of a year. Simple interest is calculated from the original principal, unlike compound interest.
+
+### Common Checks
+
+- Keep units and ratio order consistent; a rate and its reciprocal describe different quantities.
+- A constant ratio indicates proportionality; a constant difference alone does not.
+- Use both coordinates in the same order when computing slope. A line through the origin is required for a proportional relationship.
+- Convert percent to decimal and identify the correct base before calculating; interpret money and whole-item answers in context.
+
+### Source Material
+
+Canvas Unit 3 weeks from 10/19 through 11/20: Rate; Proportional and Non.Proportional Relationships; Graph and Solve Proportional Relationships; Constant Rate of Change; Slope; Percent Proportion and Equation; Discounts, Markups, Sales Tax and Tips; Simple Interest; corresponding answer keys and practice; Qualitative Graphs; and Slope and Similar Triangles.
+
+---
+
+## Unit 4: Linear Relationships
+
+### Rate of Change and Slope
+
+The slope of a nonvertical line is its constant rate of change: `m = (y₂ − y₁)/(x₂ − x₁)`. Subtract coordinates in matching order. Positive slope rises from left to right, negative slope falls, a horizontal line has slope zero, and a vertical line has undefined slope. The units of slope are the units of `y` per unit of `x`.
+
+### Graphing Linear Equations
+
+In **slope-intercept form**, `y = mx + b`, `m` is slope and `b` is the y-intercept. Plot `(0, b)`, then use rise over run to find another point and draw the line. For `y = 2x − 3`, begin at `(0, −3)` and move right 1 and up 2 to `(1, −1)`. Check a point by substituting both coordinates into the original equation. A table of solutions gives another way to graph; at least two distinct points determine a line.
+
+### Write an Equation from Two Points
+
+First calculate the slope. Then use **point-slope form**, `y − y₁ = m(x − x₁)`, and simplify to slope-intercept form when requested. Through `(-3, 7)` and `(1, -1)`, the slope is `(-1 − 7)/(1 − (-3)) = -2`. Using `(1, -1)` gives `y + 1 = -2(x − 1)`, or `y = -2x + 1`. Substitute both original points to check. Two points with the same x-coordinate define a vertical line `x = constant`, which cannot be written as `y = mx + b`.
+
+### Source Material
+
+Canvas Unit 3, week of 11/30–12/04: `Unit 4 Rate of Change.Slope.pdf`, `Unit 4 Graphing Equations.pdf`, and `Unit 4 Writing Linear Equations Given Two Points.pdf`.
